@@ -21,11 +21,11 @@ Pensando nisso, a equipe de desenvolvimento planejou uma plataforma que integra 
 
 ## Tecnologias
 
-**Front-end:** React, TypeScript, HTML5, CSS3.
-**Back-end:** Node.js, JavaScript, Express, Knex.js.
-**Banco de dados:** PostgreSQL.
-**Hospedagem:** Render, Neon.
-**Segurança:** bcrypt, JWT.
+- **Front-end:** React, TypeScript, HTML5, CSS3.
+- **Back-end:** Node.js, JavaScript, Express, Knex.js.
+- **Banco de dados:** PostgreSQL.
+- **Hospedagem:** Render, Neon.
+- **Segurança:** bcrypt, JWT.
 
 ## URL
 https://plano-leve-front.onrender.com
