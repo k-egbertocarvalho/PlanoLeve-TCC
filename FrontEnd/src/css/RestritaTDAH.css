@@ -1,0 +1,101 @@
+.tdah-secao .tasks-panel {
+  width: 100%;
+  max-width: none;
+}
+
+.tdah-cabecalho {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.tdah-cabecalho button,
+.tdah-link-botao {
+  padding: 8px 16px;
+  border-radius: 10px;
+  border: 1px solid rgba(0, 0, 0, 0.25);
+  background: transparent;
+  color: inherit;
+  cursor: pointer;
+  font: inherit;
+  text-decoration: none;
+}
+
+.tdah-link-botao {
+  display: inline-block;
+  border-color: transparent;
+  background: #6d4aff;
+  color: #fff;
+}
+
+.tdah-vazio {
+  margin: 12px 0 0;
+  opacity: 0.7;
+}
+
+.topo-navbar {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.menu-hamburguer {
+    display: none;
+    background: transparent;
+    border: none;
+    color: white;
+    cursor: pointer;
+    padding: 5px;
+}
+
+@media (max-width: 860px) {
+
+    .Navbar-Lateral {
+        position: relative;
+        width: 100%;
+        height: auto;
+        min-height: 75px;
+        padding: 12px 20px;
+        align-items: stretch;
+    }
+
+    .topo-navbar {
+        justify-content: space-between;
+    }
+
+    #logores {
+        margin-bottom: 0;
+    }
+
+    .menu-hamburguer {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    #Nav-Bar {
+        display: none;
+        flex-direction: column;
+        align-items: center;
+        gap: 12px;
+        margin-top: 15px;
+    }
+
+    .Navbar-Lateral.menu-aberto #Nav-Bar {
+        display: flex;
+    }
+
+    .AlinhaIcon {
+        width: 100%;
+        max-width: 250px;
+        justify-content: center;
+    }
+
+    #Div2 {
+        margin-left: 0;
+        padding-top: 20px;
+    }
+}

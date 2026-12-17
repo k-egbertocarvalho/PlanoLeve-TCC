@@ -1,0 +1,148 @@
+.notif-container {
+  --notif-destaque: #7c3aed;
+  position: relative;
+}
+
+.notif-sino {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  border: none;
+  border-radius: 50%;
+  background: transparent;
+  color: inherit;
+  cursor: pointer;
+}
+
+.notif-sino:hover {
+  background: rgba(124, 58, 237, 0.1);
+}
+
+.notif-contador {
+  position: absolute;
+  top: 2px;
+  right: 2px;
+  min-width: 18px;
+  height: 18px;
+  padding: 0 5px;
+  border-radius: 9px;
+  background: #e11d48;
+  color: #fff;
+  font-size: 11px;
+  font-weight: 700;
+  line-height: 18px;
+  text-align: center;
+}
+
+.notif-painel {
+  position: absolute;
+  top: calc(100% + 8px);
+  right: 0;
+  z-index: 50;
+  width: min(360px, calc(100vw - 32px));
+  max-height: 480px;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  background: #fff;
+  color: #1f2937;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+}
+
+.notif-topo {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 12px 14px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.notif-topo h4 {
+  margin: 0;
+  font-size: 15px;
+}
+
+.notif-marcar-todas {
+  border: none;
+  background: transparent;
+  color: var(--notif-destaque);
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.notif-lista {
+  margin: 0;
+  padding: 0;
+  overflow-y: auto;
+  list-style: none;
+}
+
+.notif-item {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  width: 100%;
+  padding: 12px 14px;
+  border: none;
+  border-bottom: 1px solid #f3f4f6;
+  background: #fff;
+  color: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.notif-item:hover {
+  background: #f9fafb;
+}
+
+.notif-item.nao-lida {
+  border-left: 4px solid var(--notif-destaque);
+  background: #f5f3ff;
+  font-weight: 600;
+}
+
+.notif-mensagem {
+  font-size: 14px;
+  line-height: 1.35;
+}
+
+.notif-item small {
+  color: #6b7280;
+  font-size: 12px;
+  font-weight: 400;
+}
+
+.notif-vazio,
+.notif-erro {
+  margin: 0;
+  padding: 18px 14px;
+  font-size: 14px;
+  text-align: center;
+}
+
+.notif-erro {
+  color: #b91c1c;
+}
+
+.notif-mais {
+  padding: 12px;
+  border: none;
+  border-top: 1px solid #e5e7eb;
+  background: #fff;
+  color: var(--notif-destaque);
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.notif-mais:disabled {
+  opacity: 0.6;
+  cursor: default;
+}

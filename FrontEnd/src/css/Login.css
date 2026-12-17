@@ -1,0 +1,384 @@
+* {
+    box-sizing: border-box;
+}
+
+#logo {
+    font-size: 2.5rem;
+    font-weight: bold;
+    font-family: Oswald;
+    margin-top: 15px;
+    margin-bottom: 15px;
+}
+
+.linklogo {
+    margin-top: 10px;
+}
+
+#Cadastro{
+    min-height: 100vh;
+    width: 100%;
+    display: flex;
+}
+
+#Dados{
+    width: 50%;
+    min-height: 100vh;
+    background: var(--branco);
+    display: flex;
+    flex-direction: column;
+}
+
+hr{
+    width: 100%;
+
+    border: 0;
+    border-top: 1px solid var(--cinza);
+
+    margin: 0;
+}
+
+.cadpform1 {
+    width: 100%;
+    max-width: 375px;
+    max-height: 450px;
+
+    border: none;
+    border-radius: 30px;
+
+    background: var(--cinza);
+
+    padding: 25px 20px 0px;
+
+    margin: 0;
+
+    text-align: center;
+}
+
+
+.cadpform1 input {
+    width: 100%;
+    max-width: 350px;
+    height: 29px;
+
+    padding: 5px 15px;
+
+    margin: 0;
+
+    border-radius: 20px;
+
+    border: 2px solid var(--cinza2);
+
+    background: var(--branco);
+
+    outline: none;
+
+    font-size: 13px;
+
+    transition: 0.2s;
+}
+
+.cadpform1 input:focus {
+    border-color: var(--roxo-medio);
+
+    background: var(--branco);
+
+    box-shadow: 0 0 0 2px rgba(113, 85, 232, 0.10);
+}
+
+.cadpform1 p{
+    text-align: left;
+} 
+
+.Lcad p{
+    margin-top: 90px;
+}
+
+.lCad{
+    color:#6C46F3;
+    text-decoration:none;
+    font-weight:600;
+    margin-left:6px
+}
+
+#Mensagem {
+    width: 90%;
+    margin: 0 auto;
+    text-align: center;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#Dados .titulo {
+    color: #6749D4;
+    font-size: 32px;
+
+    margin-top: 0px;
+    margin-bottom: 5px;
+}
+
+#Dados .subt {
+    font-size: 13px;
+    font-weight: bold;
+
+    margin: 0 0 20px;
+
+    color: var(--preto);
+}
+
+#Dados hr {
+    width: 100%;
+
+    border: 0;
+    border-top: 1px solid var(--cinza);
+
+    margin: 0;
+}
+
+#Dados-PE {
+    flex: 1;
+
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+
+    padding-top: 50px;
+    padding-bottom: 30px;
+}
+
+#Dados-PE h2{
+    color: #6749D4;   
+}
+
+#Img-Lateral{
+   width: 50%;
+    min-height: 100vh;
+
+    background: linear-gradient(
+        135deg,
+        #c7c1fd 0%,
+        #b9b3f2 30%,
+        #777397 100%
+    );
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+}
+
+.Img-Lat{
+     width: 90%;
+    max-width: 420px;
+    height: 490px;
+
+    border-radius: 30px;
+
+    background: rgba(255, 255, 255, 0.20);
+
+    border: 1px solid rgba(255, 255, 255, 0.60);
+
+    box-shadow:
+        inset 0 0 20px rgba(255, 255, 255, 0.15);
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center
+}
+
+fieldset{
+    height: 450px;
+    width: 300px;
+    border-radius: 30px;
+    align-items: center;
+    text-align: center;
+    background: #ebeaea;
+    border: 0;
+}
+
+fieldset h2 {
+    margin-top: 25px;
+}
+
+fieldset #LG {
+    margin-top: 30px;
+}
+
+fieldset h6 {
+    margin-top: 28px;
+}
+
+.ipt{
+    width: 350px;
+    height: 28px;
+    padding: 0 15px;
+    
+    border: 2px solid #d4d4d4;
+    border-radius: 20px;
+
+    background-color: #f0f0f0;
+    
+    font-size: 14px;
+    color: #555;
+    margin-top: 1px;
+    outline: none;
+    box-sizing: border-box;
+}
+
+.ipt::placeholder{
+    color: #888;
+}
+
+.ipt:focus {
+    border-color: #7155e8;
+
+    background: white;
+
+    box-shadow: 0 0 0 2px rgba(113, 85, 232, 0.10);
+}
+
+.bh{
+	background: linear-gradient(135deg, #6d54e1 0%, #7f6ef6 100%);
+	border: none;
+	outline: none;
+	color: #ffffff;
+	font-size: 0.95rem;
+	font-weight: 600;
+	cursor: pointer;
+	padding: 0.65rem 1.4rem;
+	transition: transform .18s ease, background .18s ease, box-shadow .18s ease;
+	border-radius: 999px;
+	box-shadow: 0 14px 30px rgba(103, 73, 212, 0.18);
+    margin-top: 2px;
+}
+
+
+
+.bh1{
+	background: linear-gradient(135deg, #6d54e1 0%, #7f6ef6 100%);
+	border: none;
+	outline: none;
+	color: #ffffff;
+	font-size: 0.95rem;
+	font-weight: 600;
+	cursor: pointer;
+	padding: 0.5rem 0.8rem;
+	transition: transform .18s ease, background .18s ease, box-shadow .18s ease;
+	border-radius: 999px;
+	box-shadow: 0 14px 30px rgba(103, 73, 212, 0.18);
+    margin-top: -40px;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.bhentrar{
+    width: 250px;
+    height: 40px;
+
+    margin: 15px 0 10px;
+
+    border: none;
+    border-radius: 25px;
+
+    background: var(--roxo-medio);
+
+    color: var(--branco);
+
+    font-size: 14px;
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: 0.2s;
+}
+
+.bhentrar:hover{
+    transform: translateY(-2px);
+	background: linear-gradient(135deg, #8562f9 0%, #7a5cf4 100%);
+}
+
+.bhentrar:active{
+    transform: translateY(0);
+	box-shadow: 0 8px 18px rgba(103, 73, 212, 0.16);
+}
+.bh1:hover{
+	transform: translateY(-2px);
+	background: linear-gradient(135deg, #8562f9 0%, #7a5cf4 100%);
+}
+
+.bh1:active{
+	transform: translateY(0);
+	box-shadow: 0 8px 18px rgba(103, 73, 212, 0.16);
+}
+
+.Link {
+    text-decoration: none;
+}
+
+p {
+    margin-bottom: 5px;
+}
+
+.buttons {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 20px;
+}
+
+#LG h5{
+    margin-top: 10px;
+}
+
+.googleButtonWrapper {
+  margin-top: 8px;
+}
+
+.googleButtonWrapper > div {
+    width: 100%;
+    max-width: 260px;
+}
+
+.googleButtonWrapper iframe {
+    width: 100% !important;
+    max-width: 260px !important;
+}
+
+
+#semcad {
+    margin-top: -5px;
+    padding: 5px;
+}
+
+@media (max-width: 900px) {
+    #Dados {
+        width: 100%;
+    }
+
+    #Img-Lateral {
+        display: none;
+    }
+
+    .cadpform {
+        width: 90%;
+    }
+}
+
+@media (max-width: 600px) {
+    #Mensagem {
+        width: 90%;
+    }
+
+    .cadpform {
+        width: 90%;
+        height: 515px;
+    }
+
+    .cadpform input {
+        width: 100%;
+    }
+}

@@ -1,0 +1,481 @@
+* {
+    box-sizing: border-box;
+}
+
+:root {
+  --branco: #FFFFFF;
+  --cinza: #ebeaea;
+  --cinza2: #cecece;
+  --preto: #303030;
+  --roxo-medio: #6345d1;
+  --roxo-escuro: #6750A4;
+  --roxo-claro: #C7C1FD;
+}
+
+#logo {
+  font-size: 2.5rem;
+  font-weight: bold;
+  font-family: Oswald ;
+  margin-top: 15px;
+  margin-bottom: 15px;
+}
+
+.plano {
+    color: var(--preto)
+}
+
+.leve {
+    color: var(--roxo-escuro);
+}
+
+.cad {
+    min-height: 100vh;
+    width: 100%;
+    display: flex;
+}
+
+.cad-esquerda {
+    width: 50%;
+    min-height: 100vh;
+    background: var(--branco);
+    display: flex;
+    flex-direction: column;
+}
+
+.linklogo {
+    margin-top: 10px;
+}
+
+.sec1 {
+    width: 90%;
+    margin: 0 auto;
+    text-align: center;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.sec1 h1 {
+    color: var(--roxo-medio);
+
+    font-size: 32px;
+
+    margin-top: 0px;
+    margin-bottom: 5px;
+}
+
+.sec1 .subt {
+    font-size: 13px;
+    font-weight: bold;
+    margin: 0 0 12px;
+    color: var(--preto);
+}
+
+.sec1 hr {
+    width: 100%;
+
+    border: 0;
+    border-top: 1px solid var(--cinza);
+
+    margin: 0;
+}
+
+.sec2 {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+
+    padding-top: 18px;
+    padding-bottom: 12px;
+}
+
+.sec2 h2 {
+    color: var(--roxo-medio);
+    font-size: 21px;
+    margin: 0 0 15px;
+}
+
+.cadpform {
+    width: 100%;
+    max-width: 375px;
+    height: auto;
+    min-height: 0;
+
+    border: none;
+    border-radius: 30px;
+    background: var(--cinza);
+
+    padding: 16px 20px 12px;
+    margin: 0;
+
+    text-align: center;
+}
+
+.cadpform input {
+    display: block;
+    width: 100%;
+    max-width: 350px;
+    height: 29px;
+
+    padding: 5px 15px;
+
+    margin: 0 auto;
+
+    border-radius: 20px;
+
+    border: 2px solid var(--cinza2);
+
+    background: var(--branco);
+
+    outline: none;
+
+    font-size: 13px;
+
+    transition: 0.2s;
+}
+
+.cadpform input:focus {
+    border-color: var(--roxo-medio);
+
+    background: var(--branco);
+
+    box-shadow: 0 0 0 2px rgba(113, 85, 232, 0.10);
+}
+
+.cadpform p{
+    text-align: left;
+}
+
+.divnome > p,
+.divemail > p,
+.divsenha > p {
+    margin: 4px 0;
+}
+
+.linhaSenha .btnVer {
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+
+    border: none;
+    background: transparent;
+    padding: 0;
+
+    cursor: pointer;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 5px;
+
+    border: none;
+    background: transparent;
+    cursor: pointer;
+}
+
+.btnVer:hover {
+    color: #5739d5;
+}
+
+.aa p{
+    margin-top: 30px;
+    align-items: center;
+    text-align: center;
+}
+
+.divnome {
+    position: relative;
+    padding-bottom: 12px;
+}
+
+.divemail {
+    position: relative;
+    width: 100%;
+    padding-bottom: 22px;
+}
+
+.divsenha {
+    position: relative;
+    width: 100%;
+    padding-bottom: 22px;
+}
+
+.linhaEmail{
+    position: relative;
+    width: 100%;
+}
+
+.linhaSenha {
+    position: relative;
+    width: 100%;
+}
+
+.cadpform .pconf {
+    position: absolute;
+    top: calc(100% + 3px);
+    left: 0;
+    right: 0;
+    transform: none;
+    width: auto;
+    margin: 0;
+
+    color: crimson;
+    text-align: center;
+    font-size: 12px;
+    line-height: 1.2;
+}
+
+.btnCriar {
+    width: 270px;
+    height: 36px;
+
+    margin: 8px 0 5px;
+
+    border: none;
+    border-radius: 25px;
+
+    background: var(--roxo-medio);
+    color: var(--branco);
+
+    font-size: 14px;
+    font-weight: bold;
+
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+
+.btnCriar:hover {
+    transform: scale(1.02);
+}
+
+.cad-direita {
+    width: 50%;
+    min-height: 100vh;
+
+    background: linear-gradient(
+        135deg,
+        #c7c1fd 0%,
+        #b9b3f2 30%,
+        #777397 100%
+    );
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+}
+
+.imagem-lat {
+    width: 90%;
+    max-width: 420px;
+    height: 490px;
+
+    border-radius: 30px;
+
+    background: rgba(255, 255, 255, 0.20);
+
+    border: 1px solid rgba(255, 255, 255, 0.60);
+
+    box-shadow:
+        inset 0 0 20px rgba(255, 255, 255, 0.15);
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+}
+
+.imagem-lat img {
+    width: 90%;
+    height: 90%;
+
+    object-fit: contain;
+}
+
+.lEntrar{
+    color:#6C46F3;
+    text-decoration:none;
+    font-weight:600;
+    margin-left:6px
+}
+
+.tipoCad {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 5px;
+    margin-bottom: 5px;
+}
+
+.btnTipo {
+    width: 130px;
+    height: 32px;
+
+    border-radius: 20px;
+    border: 1px solid var(--roxo-medio);
+
+    background: var(--branco);
+    color: var(--roxo-medio);
+
+    cursor: pointer;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.btnTipo:hover {
+    background: var(--roxo-claro);
+    color: var(--roxo-escuro);
+}
+
+.btnTipo.selecionado {
+    background: var(--roxo-medio);
+    color: var(--branco);
+    border-color: var(--roxo-medio);
+}
+
+@media (max-width: 1100px) {
+
+    .cad-esquerda {
+        width: 55%;
+    }
+
+    .cad-direita {
+        width: 45%;
+    }
+
+    .cadpform {
+        max-width: 360px;
+    }
+
+    .imagem-lat {
+        width: 90%;
+        height: 420px;
+    }
+
+}
+
+@media (max-width: 900px) {
+
+    .cad {
+        min-height: 100vh;
+    }
+
+    .cad-esquerda {
+        width: 100%;
+        min-height: 100vh;
+    }
+
+    .cad-direita {
+        display: none;
+    }
+
+    .sec1 {
+        width: 90%;
+    }
+
+    .sec2 {
+        padding: 25px 0;
+        align-items: center;
+    }
+
+    .cadpform {
+        width: 90%;
+        max-width: 400px;
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .cad {
+        flex-direction: column;
+        min-height: 100dvh;
+    }
+
+    .cad-esquerda {
+        width: 100%;
+        min-height: 100dvh;
+    }
+
+    #logo {
+        font-size: 2rem;
+        margin-top: 10px;
+        margin-bottom: 10px;
+    }
+
+    .sec1 {
+        width: 90%;
+    }
+
+    .sec1 h1 {
+        font-size: 25px;
+    }
+
+    .sec1 .subt {
+        font-size: 12px;
+    }
+
+    .sec2 {
+        width: 100%;
+        padding: 20px 0;
+        align-items: flex-start;
+    }
+
+    .cadpform {
+        width: 92%;
+        max-width: 375px;
+        padding: 20px 15px;
+        border-radius: 25px;
+    }
+
+    .sec2 h2 {
+        font-size: 20px;
+    }
+
+    .cadpform input {
+        width: 100%;
+        max-width: none;
+    }
+
+    .tipoCad {
+        gap: 10px;
+    }
+
+    .btnTipo {
+        width: 50%;
+        max-width: 140px;
+        font-size: 12px;
+    }
+
+    .btnCriar {
+        width: 90%;
+        max-width: 250px;
+    }
+
+    .aa p {
+        margin-top: 20px;
+        font-size: 13px;
+    }
+
+}
+
+@media (max-width: 360px) {
+
+    .sec1 h1 {
+        font-size: 22px;
+    }
+
+    .cadpform {
+        width: 95%;
+        padding: 18px 12px;
+    }
+
+    .btnTipo {
+        font-size: 11px;
+    }
+
+}
